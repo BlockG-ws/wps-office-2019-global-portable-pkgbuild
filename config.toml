@@ -25,6 +25,7 @@ enable = false
 [privacy]
 x11_compat = true
 classic_notif = false
+file_forwarding = true
 
 [privacy.lockdown_options]
 seccomp_whitelist = false

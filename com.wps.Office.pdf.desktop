@@ -4,7 +4,7 @@ Name[zh_CN]=WPS PDF
 GenericName=Kingsoft Pdf Reader
 GenericName[zh_CN]=WPS PDF
 Comment=Kingsoft Office suite
-Exec=env PORTABLE_CONF=com.wps.Office portable --forward-file -- wpspdf %F
+Exec=env PORTABLE_CONF=com.wps.Office portable -- wpspdf %F
 TryExec=portable
 Icon=wps-office2019-pdfmain
 Type=Application

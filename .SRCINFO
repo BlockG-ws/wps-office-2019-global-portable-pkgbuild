@@ -1,7 +1,7 @@
-pkgbase = wps-office-portable
+pkgbase = wps-office-2019-global-portable
 	pkgdesc = Kingsoft Office (WPS Office), repackaged from the Flathub manifest and sandboxed by Portable
 	pkgver = 11.1.0.11723
-	pkgrel = 2
+	pkgrel = 3
 	url = https://www.wps.com/linux
 	arch = x86_64
 	license = LicenseRef-WPS-EULA
@@ -101,4 +101,4 @@ pkgbase = wps-office-portable
 	b2sums = 9598d13eae0411878c1af8e5d875c3b1fc09f4e6649edfbbf3b0a819c4c585648521f0b30ffd1318f5106cfde9c899d3db70c8ffe36dac59f3f98b5fd7dab115
 	b2sums = 66deb179d1f1f4e2e35f6d50acfbacce80595d5128f5fed8c1871838c210dbf1a7173a87dd937d64997844c8f478c8f81120f71e33b9d59d980e179d103ff31c
 
-pkgname = wps-office-portable
+pkgname = wps-office-2019-global-portable

@@ -2,7 +2,7 @@
 
 pkgname=wps-office-2019-global-portable
 pkgver=11.1.0.11723
-pkgrel=2
+pkgrel=3
 pkgdesc="Kingsoft Office (WPS Office), repackaged from the Flathub manifest and sandboxed by Portable"
 arch=('x86_64')
 url="https://www.wps.com/linux"
